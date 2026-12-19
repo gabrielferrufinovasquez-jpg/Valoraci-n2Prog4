@@ -1,0 +1,11 @@
+﻿No se puede ingresar: falta confirmar la reserva
+Reserva confirmada: Familia Suárez, habitación 204
+Ingreso registrado: Familia Suárez ocupa la 204
+No se puede cancelar: el huésped ya ingresó
+Salida registrada: Familia Suárez deja la 204
+  [Limpieza] Preparar la habitación 204
+  [Facturación] Emitir la factura de Familia Suárez
+  [Recepción] Habitación 204 libre desde mañana
+No se puede registrar la salida: la reserva está FINALIZADA
+Reserva cancelada: Pedro Lima
+No se puede confirmar: la reserva está CANCELADA
