@@ -22,3 +22,9 @@ class Recepcion : IObservadorSalida
     public void AlSalir(Reserva r) =>
         Console.WriteLine($"  [Recepción] Habitación {r.Habitacion} libre desde mañana");
 }
+
+class Encuesta : IObservadorSalida
+{
+    public void AlSalir(Reserva r) =>
+        Console.WriteLine($"  [Encuesta] Enviar encuesta de satisfacción a {r.Huesped}");
+}

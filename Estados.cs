@@ -12,6 +12,8 @@ abstract class EstadoReserva
         Console.WriteLine($"No se puede cancelar: la reserva está {Nombre}");
     public virtual void Salir(Reserva r) =>
         Console.WriteLine($"No se puede registrar la salida: la reserva está {Nombre}");
+    public virtual void MarcarAusente(Reserva r) =>
+        Console.WriteLine($"No se puede marcar ausente: la reserva está {Nombre}");
 }
 
 class Pendiente : EstadoReserva
@@ -30,6 +32,8 @@ class Pendiente : EstadoReserva
         r.CambiarEstado(new Cancelada());
         Console.WriteLine($"Reserva cancelada: {r.Huesped}");
     }
+
+        
 }
 
 class Confirmada : EstadoReserva
@@ -45,6 +49,12 @@ class Confirmada : EstadoReserva
     {
         r.CambiarEstado(new Cancelada());
         Console.WriteLine($"Reserva cancelada: {r.Huesped}");
+    }
+
+        public override void MarcarAusente(Reserva r)
+    {
+        r.CambiarEstado(new NoSePresento());
+        Console.WriteLine($"Reserva marcada como no presentada: {r.Huesped}");
     }
 }
 
@@ -64,3 +74,4 @@ class Ocupada : EstadoReserva
 
 class Finalizada : EstadoReserva { public override string Nombre => "FINALIZADA"; }
 class Cancelada  : EstadoReserva { public override string Nombre => "CANCELADA"; }
+class NoSePresento : EstadoReserva { public override string Nombre => "NO_SE_PRESENTO"; }

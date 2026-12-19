@@ -25,4 +25,5 @@ class Reserva
     public void Ingresar() => estado.Ingresar(this);
     public void Cancelar() => estado.Cancelar(this);
     public void Salir() => estado.Salir(this);
+    public void MarcarAusente() => estado.MarcarAusente(this);
 }
